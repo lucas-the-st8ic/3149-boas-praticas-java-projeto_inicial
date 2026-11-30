@@ -32,4 +32,5 @@ public class ClientHttpConfiguration {
 
         return client.send(request, HttpResponse.BodyHandlers.ofString());
     }
+
 }
