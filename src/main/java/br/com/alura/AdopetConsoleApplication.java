@@ -1,7 +1,5 @@
 package br.com.alura;
 
-import br.com.alura.client.ClientHttpConfiguration;
-
 import java.util.Scanner;
 
 public class AdopetConsoleApplication {
@@ -9,8 +7,6 @@ public class AdopetConsoleApplication {
     public static void main(String[] args) {
 
         CommandExecutor executor = new CommandExecutor();
-
-        ClientHttpConfiguration client = new ClientHttpConfiguration();
 
         System.out.println("##### BOAS VINDAS AO SISTEMA ADOPET CONSOLE #####");
         try {
