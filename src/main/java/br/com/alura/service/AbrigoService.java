@@ -17,7 +17,7 @@ public class AbrigoService {
     public AbrigoService(ClientHttpConfiguration client) {
         this.client = client;
     }
-    
+
     public void listarAbrigo() throws IOException, InterruptedException {
 
         String uri = "http://localhost:8080/abrigos";
