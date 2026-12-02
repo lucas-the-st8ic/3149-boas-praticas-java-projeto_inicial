@@ -17,8 +17,7 @@ public class AbrigoService {
     public AbrigoService(ClientHttpConfiguration client) {
         this.client = client;
     }
-
-
+    
     public void listarAbrigo() throws IOException, InterruptedException {
 
         String uri = "http://localhost:8080/abrigos";
@@ -28,11 +27,10 @@ public class AbrigoService {
 
         List<Abrigo> abrigoList = Arrays.stream(abrigos).toList();
 
-        System.out.println("Abrigos cadastrados:");
-        for (Abrigo abrigo : abrigoList) {
-            long id = abrigo.getId();
-            String nome = abrigo.getNome();
-            System.out.println(id + " - " + nome);
+        if(abrigoList.isEmpty()) {
+            System.out.println("Não há abrigos cadastrados.");
+        } else {
+            exibirAbrigosCadastrados(abrigoList);
         }
     }
 
@@ -59,5 +57,13 @@ public class AbrigoService {
         }
     }
 
+    private void exibirAbrigosCadastrados(List<Abrigo> abrigos) {
+        System.out.println("Abrigos cadastrados:");
+        for (Abrigo abrigo : abrigos) {
+            long id = abrigo.getId();
+            String nome = abrigo.getNome();
+            System.out.println(id + " - " + nome);
+        }
+    }
 
 }
